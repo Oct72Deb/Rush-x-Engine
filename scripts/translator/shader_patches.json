@@ -1,0 +1,503 @@
+{
+ "_scalar_if": [
+  "79f473624acd0bcc",
+  "8bae908a39ae1f1c",
+  "95d626d09ad8a406",
+  "afe7fd60103fe6d6",
+  "ceda6ed547dba75d",
+  "38d8ce790920cc65",
+  "c94ddda043a410e9",
+  "f2936dc46df95943",
+  "b517a509297b03b6",
+  "5beb307872a562be",
+  "39e863363e7d655b",
+  "48facb183ca302a7",
+  "68d3fc11f6164e72",
+  "bbeca270bcec39dd"
+ ],
+ "79f473624acd0bcc": [
+  [
+   "  v2 = 0;",
+   "  v2 = asuint(i.pos.x);  // PS input VGPRs: v0,v1 = interp I/J, v2,v3 = POS_X/POS_Y"
+  ],
+  [
+   "  v3 = 0;",
+   "  v3 = asuint(i.pos.y);"
+  ],
+  [
+   "[loop] for (uint lp1 = 0; lp1 < 4096u; ++lp1) {   // loop head label_0078",
+   "[loop] for (uint lp1 = 0; lp1 < 64u; ++lp1) {   // loop head label_0078  (data-driven count/list walk: capped so stale UI buffers during loads cannot TDR the GPU)"
+  ],
+  [
+   "[loop] for (uint lp43 = 0; lp43 < 4096u; ++lp43) {   // loop head label_4548",
+   "[loop] for (uint lp43 = 0; lp43 < 64u; ++lp43) {   // loop head label_4548  (data-driven count/list walk: capped so stale UI buffers during loads cannot TDR the GPU)"
+  ],
+  [
+   "[loop] for (uint lp44 = 0; lp44 < 4096u; ++lp44) {   // loop head label_4768",
+   "[loop] for (uint lp44 = 0; lp44 < 64u; ++lp44) {   // loop head label_4768  (data-driven count/list walk: capped so stale UI buffers during loads cannot TDR the GPU)"
+  ],
+  [
+   "Tx_sp23_r0[0 + u10 * 1]",
+   "Tx_sp23_r0[min(0 + u10 * 1, 1023u)]"
+  ],
+  [
+   "Tx_sp23_r0[0 + u6 * 1]",
+   "Tx_sp23_r0[min(0 + u6 * 1, 1023u)]"
+  ],
+  [
+   "Tx_sp23_r0[0 + u7 * 1]",
+   "Tx_sp23_r0[min(0 + u7 * 1, 1023u)]"
+  ],
+  [
+   "Tx_sp24_r0[0 + u10 * 1]",
+   "Tx_sp24_r0[min(0 + u10 * 1, 255u)]"
+  ],
+  [
+   "Tx_sp24_r0[0 + u6 * 1]",
+   "Tx_sp24_r0[min(0 + u6 * 1, 255u)]"
+  ],
+  [
+   "Tx_sp24_r0[0 + u7 * 1]",
+   "Tx_sp24_r0[min(0 + u7 * 1, 255u)]"
+  ],
+  [
+   "[loop] for (uint lp10 = 0; lp10 < 4096u; ++lp10)",
+   "[loop] for (uint lp10 = 0; lp10 < 128u; ++lp10)"
+  ],
+  [
+   "[loop] for (uint lp11 = 0; lp11 < 4096u; ++lp11)",
+   "[loop] for (uint lp11 = 0; lp11 < 128u; ++lp11)"
+  ],
+  [
+   "[loop] for (uint lp12 = 0; lp12 < 4096u; ++lp12)",
+   "[loop] for (uint lp12 = 0; lp12 < 128u; ++lp12)"
+  ],
+  [
+   "[loop] for (uint lp13 = 0; lp13 < 4096u; ++lp13)",
+   "[loop] for (uint lp13 = 0; lp13 < 128u; ++lp13)"
+  ],
+  [
+   "[loop] for (uint lp14 = 0; lp14 < 4096u; ++lp14)",
+   "[loop] for (uint lp14 = 0; lp14 < 128u; ++lp14)"
+  ],
+  [
+   "[loop] for (uint lp15 = 0; lp15 < 4096u; ++lp15)",
+   "[loop] for (uint lp15 = 0; lp15 < 128u; ++lp15)"
+  ],
+  [
+   "[loop] for (uint lp16 = 0; lp16 < 4096u; ++lp16)",
+   "[loop] for (uint lp16 = 0; lp16 < 128u; ++lp16)"
+  ],
+  [
+   "[loop] for (uint lp17 = 0; lp17 < 4096u; ++lp17)",
+   "[loop] for (uint lp17 = 0; lp17 < 128u; ++lp17)"
+  ],
+  [
+   "[loop] for (uint lp18 = 0; lp18 < 4096u; ++lp18)",
+   "[loop] for (uint lp18 = 0; lp18 < 128u; ++lp18)"
+  ],
+  [
+   "[loop] for (uint lp19 = 0; lp19 < 4096u; ++lp19)",
+   "[loop] for (uint lp19 = 0; lp19 < 128u; ++lp19)"
+  ],
+  [
+   "[loop] for (uint lp2 = 0; lp2 < 4096u; ++lp2)",
+   "[loop] for (uint lp2 = 0; lp2 < 128u; ++lp2)"
+  ],
+  [
+   "[loop] for (uint lp20 = 0; lp20 < 4096u; ++lp20)",
+   "[loop] for (uint lp20 = 0; lp20 < 128u; ++lp20)"
+  ],
+  [
+   "[loop] for (uint lp21 = 0; lp21 < 4096u; ++lp21)",
+   "[loop] for (uint lp21 = 0; lp21 < 128u; ++lp21)"
+  ],
+  [
+   "[loop] for (uint lp22 = 0; lp22 < 4096u; ++lp22)",
+   "[loop] for (uint lp22 = 0; lp22 < 128u; ++lp22)"
+  ],
+  [
+   "[loop] for (uint lp23 = 0; lp23 < 4096u; ++lp23)",
+   "[loop] for (uint lp23 = 0; lp23 < 128u; ++lp23)"
+  ],
+  [
+   "[loop] for (uint lp24 = 0; lp24 < 4096u; ++lp24)",
+   "[loop] for (uint lp24 = 0; lp24 < 128u; ++lp24)"
+  ],
+  [
+   "[loop] for (uint lp25 = 0; lp25 < 4096u; ++lp25)",
+   "[loop] for (uint lp25 = 0; lp25 < 128u; ++lp25)"
+  ],
+  [
+   "[loop] for (uint lp26 = 0; lp26 < 4096u; ++lp26)",
+   "[loop] for (uint lp26 = 0; lp26 < 128u; ++lp26)"
+  ],
+  [
+   "[loop] for (uint lp27 = 0; lp27 < 4096u; ++lp27)",
+   "[loop] for (uint lp27 = 0; lp27 < 128u; ++lp27)"
+  ],
+  [
+   "[loop] for (uint lp28 = 0; lp28 < 4096u; ++lp28)",
+   "[loop] for (uint lp28 = 0; lp28 < 128u; ++lp28)"
+  ],
+  [
+   "[loop] for (uint lp29 = 0; lp29 < 4096u; ++lp29)",
+   "[loop] for (uint lp29 = 0; lp29 < 128u; ++lp29)"
+  ],
+  [
+   "[loop] for (uint lp3 = 0; lp3 < 4096u; ++lp3)",
+   "[loop] for (uint lp3 = 0; lp3 < 128u; ++lp3)"
+  ],
+  [
+   "[loop] for (uint lp30 = 0; lp30 < 4096u; ++lp30)",
+   "[loop] for (uint lp30 = 0; lp30 < 128u; ++lp30)"
+  ],
+  [
+   "[loop] for (uint lp31 = 0; lp31 < 4096u; ++lp31)",
+   "[loop] for (uint lp31 = 0; lp31 < 128u; ++lp31)"
+  ],
+  [
+   "[loop] for (uint lp32 = 0; lp32 < 4096u; ++lp32)",
+   "[loop] for (uint lp32 = 0; lp32 < 128u; ++lp32)"
+  ],
+  [
+   "[loop] for (uint lp33 = 0; lp33 < 4096u; ++lp33)",
+   "[loop] for (uint lp33 = 0; lp33 < 128u; ++lp33)"
+  ],
+  [
+   "[loop] for (uint lp34 = 0; lp34 < 4096u; ++lp34)",
+   "[loop] for (uint lp34 = 0; lp34 < 128u; ++lp34)"
+  ],
+  [
+   "[loop] for (uint lp35 = 0; lp35 < 4096u; ++lp35)",
+   "[loop] for (uint lp35 = 0; lp35 < 128u; ++lp35)"
+  ],
+  [
+   "[loop] for (uint lp36 = 0; lp36 < 4096u; ++lp36)",
+   "[loop] for (uint lp36 = 0; lp36 < 128u; ++lp36)"
+  ],
+  [
+   "[loop] for (uint lp37 = 0; lp37 < 4096u; ++lp37)",
+   "[loop] for (uint lp37 = 0; lp37 < 128u; ++lp37)"
+  ],
+  [
+   "[loop] for (uint lp38 = 0; lp38 < 4096u; ++lp38)",
+   "[loop] for (uint lp38 = 0; lp38 < 128u; ++lp38)"
+  ],
+  [
+   "[loop] for (uint lp39 = 0; lp39 < 4096u; ++lp39)",
+   "[loop] for (uint lp39 = 0; lp39 < 128u; ++lp39)"
+  ],
+  [
+   "[loop] for (uint lp4 = 0; lp4 < 4096u; ++lp4)",
+   "[loop] for (uint lp4 = 0; lp4 < 128u; ++lp4)"
+  ],
+  [
+   "[loop] for (uint lp40 = 0; lp40 < 4096u; ++lp40)",
+   "[loop] for (uint lp40 = 0; lp40 < 128u; ++lp40)"
+  ],
+  [
+   "[loop] for (uint lp41 = 0; lp41 < 4096u; ++lp41)",
+   "[loop] for (uint lp41 = 0; lp41 < 128u; ++lp41)"
+  ],
+  [
+   "[loop] for (uint lp42 = 0; lp42 < 4096u; ++lp42)",
+   "[loop] for (uint lp42 = 0; lp42 < 128u; ++lp42)"
+  ],
+  [
+   "[loop] for (uint lp5 = 0; lp5 < 4096u; ++lp5)",
+   "[loop] for (uint lp5 = 0; lp5 < 128u; ++lp5)"
+  ],
+  [
+   "[loop] for (uint lp6 = 0; lp6 < 4096u; ++lp6)",
+   "[loop] for (uint lp6 = 0; lp6 < 128u; ++lp6)"
+  ],
+  [
+   "[loop] for (uint lp7 = 0; lp7 < 4096u; ++lp7)",
+   "[loop] for (uint lp7 = 0; lp7 < 128u; ++lp7)"
+  ],
+  [
+   "[loop] for (uint lp8 = 0; lp8 < 4096u; ++lp8)",
+   "[loop] for (uint lp8 = 0; lp8 < 128u; ++lp8)"
+  ],
+  [
+   "[loop] for (uint lp9 = 0; lp9 < 4096u; ++lp9)",
+   "[loop] for (uint lp9 = 0; lp9 < 128u; ++lp9)"
+  ]
+ ],
+ "ceda6ed547dba75d": [
+  [
+   "Tx_sp51_r0[4 + u19 * 1]",
+   "Tx_sp51_r0[min(4 + u19 * 1, 18u)]"
+  ],
+  [
+   "Tx_sp51_r0[8 + u19 * 1]",
+   "Tx_sp51_r0[min(8 + u19 * 1, 18u)]"
+  ],
+  [
+   "float4 main(PSIn i)",
+   "RWByteAddressBuffer g_ctr : register(u200, space99);\nfloat4 main(PSIn i)"
+  ],
+  [
+   "  v5 = ex ? (asuint(mul_legacy(asfloat(v5), asfloat(v12)))) : v5;",
+   "  v5 = ex ? (asuint(mul_legacy(asfloat(v5), asfloat(v12)))) : v5;\n  // Photo export (bridge F12): while g_ctr[0x80000] holds a token, store the graded colour BEFORE the UI layer (Tx[15])\n  // is mixed in, as RGBA8 at 0x100000 + (y*4096 + x)*4; pixel (0,0) echoes the token at 0x80010 so the bridge knows it ran.\n  { uint pt_ = g_ctr.Load(0x80000u); if (pt_ != 0u) { uint2 pp_ = uint2(i.pos.xy);\n      if (pp_.x < 4096u && pp_.y < 2304u) { float3 pl_ = saturate(float3(asfloat(v2), asfloat(v6), asfloat(v5)));   // linear: the real RTV is *_SRGB, so encode like the hardware does\n        uint3 pb_ = uint3((pl_ <= 0.0031308 ? pl_ * 12.92 : 1.055 * pow(pl_, 1.0 / 2.4) - 0.055) * 255.0 + 0.5);\n        g_ctr.Store(0x100000u + (pp_.y * 4096u + pp_.x) * 4u, pb_.x | (pb_.y << 8) | (pb_.z << 16) | 0xFF000000u); }\n      if (pp_.x == 0u && pp_.y == 0u) g_ctr.Store(0x80010u, pt_); } }"
+  ]
+ ],
+ "_else_gate_skip": {
+  "547972b534478e91": [
+   "2694",
+   "334c",
+   "4678"
+  ]
+ },
+ "_stub_image": [
+  "c4071ab133728793"
+ ],
+ "_cs_skip": [],
+ "_cs_fast": [
+  "033931239363e7c9",
+  "035094351e886829",
+  "05569c630d53f12d",
+  "0587a6fb8a49553f",
+  "0858438c32d0e750",
+  "08e6b4fa603a9d7f",
+  "10c867130bc4a645",
+  "1279ae9d9aaadcab",
+  "17b7f3ec976bfe4b",
+  "1a10a95e787600f0",
+  "1ad36d37d019659d",
+  "1e089a3f7ab37e7c",
+  "1f8382a0d76c2c5b",
+  "2157ec61308fbee5",
+  "21d2742204491123",
+  "2312a71b0e3ba268",
+  "246b8b8b18902f7b",
+  "25f7e6bec9988f93",
+  "29f07d612c91ceae",
+  "32278cb5c1a52d3e",
+  "36b1b2d0c7929504",
+  "3af6218232eec407",
+  "3c9c153538321362",
+  "406d312d3a89b94a",
+  "422fcc08b1a94d9d",
+  "44990eb7b3d1c0e5",
+  "451149d313f0f586",
+  "471754a513437847",
+  "4763a3dfd16838d6",
+  "4ea3d0dc3df540d5",
+  "52740fd213cddaa0",
+  "547887cc061b2b36",
+  "5956c39c19cc38ca",
+  "59c31b8a277f64f4",
+  "5ca21401a4e5d0c5",
+  "619710e38bff1f45",
+  "64f9f40810859843",
+  "65a463d69237238b",
+  "66a1b3c13ac599e1",
+  "6939cf747f404519",
+  "6adc4d3d6556cd2d",
+  "6f027233774047d5",
+  "75c0e606c3c2486a",
+  "764a4566d588d1ce",
+  "76b1dabd27018940",
+  "7acc39e4a3ca1b48",
+  "7b6a10a917228d90",
+  "7d89c27e1064189a",
+  "7fa817778c7d1d2a",
+  "8019d3b16af768dd",
+  "8099a69beb7c692d",
+  "816ddf4e98f81c18",
+  "83a31f75c4d6b431",
+  "84438b61dcfe70c2",
+  "865a2f6578bcf292",
+  "895c6b7960eea33d",
+  "8dccf212701ecf73",
+  "8de0238bf5962b14",
+  "9032b4a680a12128",
+  "9100d1a460361e80",
+  "9153b8302893957d",
+  "92a5c929e1576de6",
+  "93b13f6d74f0806f",
+  "9491cb35c3ffaeaa",
+  "95a986332ed38662",
+  "99c2b6c28ae77460",
+  "9a0a54ebfb2428c5",
+  "9b0fa4c0f7ae785b",
+  "9bab40afecec5e51",
+  "9bf07810534eb3ae",
+  "9c588a295a7d65d7",
+  "9d69e39eff08203a",
+  "9d839100b987ccb9",
+  "9da6b74d8a9de352",
+  "9f08fedbf2c85718",
+  "9f7294acd910bfc2",
+  "a0f4f8c00b221fa6",
+  "a30d637b30fef359",
+  "a5191b696d672d1e",
+  "ab76b1b2abe1fd6c",
+  "ae6ced21f4ed8653",
+  "aed7faed7ca9e731",
+  "b4c363ab5557a8ae",
+  "b676491f81007deb",
+  "b6e7661e50058b07",
+  "b7deed342b4f93ff",
+  "bf2dad472a1ad49f",
+  "bfe52c3ea3bd566f",
+  "c1e34af09e493f1d",
+  "c5156070592c8287",
+  "c59525ced559c02d",
+  "c62408c061c9ec39",
+  "c6b120c45a2a335e",
+  "cccc0a57ff0059b1",
+  "cf71f0d388ae88ce",
+  "d6cfc9163e0d0c2e",
+  "d829409feea8df4c",
+  "da5481f62b34d691",
+  "dbe6eda1e755c948",
+  "e1131918488e549b",
+  "e47b53cfb607dcd3",
+  "e4c10fb18b4f16af",
+  "e5ad903ee4be4a9f",
+  "e7862d22d4418409",
+  "e8c422af6143f980",
+  "e9b594f17ffe32e5",
+  "ec3a1a65edffee64",
+  "ec773870d60f8063",
+  "ec7b83836e04f049",
+  "edb0503a6ffc4865",
+  "ef9077edbca31d33",
+  "f1009ee21a3524c7",
+  "f2050af5e9f2e40d",
+  "f7b2ef983cc87286",
+  "fb23e24706f73262",
+  "fc62ccc74e7611db",
+  "fdffaf87c84e85fd",
+  "fe086ca246bcd12d",
+  "ffe75988fc8e70d0"
+ ],
+ "_sif_any64": [
+  "48facb183ca302a7",
+  "68d3fc11f6164e72",
+  "bbeca270bcec39dd"
+ ],
+ "66414be1363cd4a7": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "6f36f5a08accc9d1": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "8d88a4bafad16b75": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "9e4c8c43da5cea58": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "c30f061aad5312ed": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "0b05454282e9d956": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "0ba65d0e0281984d": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "0bfb411921fd2230": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "1613fbd0c79d7fa5": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "21ea63f208183889": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "37425c64f7c722b0": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "453864e99cb9d930": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "4b2e067d719cabd4": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "5b58c5a7fa2ab6a0": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "7b1bd89f85e481f6": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "8e6d0672f72341d4": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "90671b440d99bc0c": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "9ad35ec8362b0880": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "a6f1065bf3c863ce": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ],
+ "b17160858b3fa355": [
+  [
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  vcc = ex && (asfloat(0u) != asfloat(v3));",
+   "1u].d[((t4 + 0u) / 4u) % 1u] = v3;\n  v2 = ex ? asuint(0.0) : v2; v3 = ex ? asuint(1.0) : v3;  // no HTILE on PC: every tile spans the whole depth range (sun shadows)\n  vcc = ex && (asfloat(0u) != asfloat(v3));"
+  ]
+ ]
+}
