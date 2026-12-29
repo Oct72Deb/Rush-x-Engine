@@ -19,8 +19,8 @@ set(RUSH_BIN_DIR "${CMAKE_BINARY_DIR}/bin")
 
 # Each component under src has its own ON/OFF switch.
 option(RUSH_BUILD_KERNELX  "Build kernelx.dll" ON)
-option(RUSH_BUILD_COMBASE  "Build combase.dll" OFF)
-option(RUSH_BUILD_ETWPLUS  "Build EtwPlus.dll" OFF)
+option(RUSH_BUILD_COMBASE  "Build combase.dll" ON)
+option(RUSH_BUILD_ETWPLUS  "Build EtwPlus.dll" ON)
 option(RUSH_BUILD_MMDEVAPI "Build MMDevAPI.dll" ON)
 option(RUSH_BUILD_D3D12_X  "Build d3d12_x.dll" ON)
 option(RUSH_BUILD_LAUNCHER "Build RushLauncher.exe" OFF)

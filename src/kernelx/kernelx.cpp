@@ -5,6 +5,7 @@
 #include <map>
 #include <psapi.h>
 #include <string>
+#include <algorithm>
 #pragma comment(lib, "psapi.lib")
 
 //
@@ -756,7 +757,7 @@ EXTERN_C PVOID WINAPI XMemAllocDefault(_In_ SIZE_T dwSize,
     return EraVirtualAlloc(nullptr, dwSize, flAllocationType, PAGE_READWRITE);
   }
 
-  void *ptr = _aligned_malloc(dwSize, 1ULL << max(4, attr.s.dwAlignment));
+  void *ptr = _aligned_malloc(dwSize, 1ULL << std::max(4, attr.s.dwAlignment));
 
   if (ptr)
     memset(ptr, 0, dwSize);
