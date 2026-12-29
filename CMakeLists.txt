@@ -109,7 +109,7 @@ function(rush_configure_target target)
 endfunction()
 
 function(rush_add_dll target)
-    add_library(${target} SHARED @ARGV)
+    add_library(${target} SHARED ${ARGN})
     rush_configure_target(${target})
     set_target_properties(${target} PROPERTIES PREFIX "" OUTPUT_NAME "${target}")
 endfunction()
